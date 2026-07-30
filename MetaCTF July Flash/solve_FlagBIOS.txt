@@ -1,0 +1,7 @@
+We've been seeing some weird NetBIOS name registrations recently, can you figure out what "hostnames" these workstations have?
+FDGLGJGMGMECGJHEHLGODDHEGCGJDAAA
+HDFPGEGDDAGEGFFPHEDAFPHHDBGOHNAA
+
+Each byte of the original hostname is split into two nibbles, and each nibble is encoded 
+as a letter A–P (nibble value 0–15 added to 'A'). Decoding both strings and concatenating them 
+(dropping the trailing null padding bytes) gives: SkillBit{n3tbi0s_dc0de_t0_w1n}
