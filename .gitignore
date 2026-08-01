@@ -1,0 +1,10 @@
+hashcat-7.1.2/rockyou.txt
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+hashcat-7.1.2/

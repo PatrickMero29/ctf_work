@@ -1,0 +1,9 @@
+dgdgdgdgdgdadd(n is 16 characters and its hashCode() is exactly -110. That's the one entry in PERMITTED_HASHCODES that lies inside Java's Integer cache range (-128..127), 
+which is the only value the broken == check in auth() can ever actually match.
+
+nc 34.40.133.67 7777
+Welcome to the self-serving hash browns machine.
+To get started, please enter a valid password.
+dgdgdgdgdgdadd(n
+> Authenticated! Here are your hash browns: 🥔🥔🥔
+bushbash{doNt-Dr1nk-jav4-foR-br3kkie}

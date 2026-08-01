@@ -1,0 +1,920 @@
+TOP.6a6cde8d.00083fdd	START
+TOP.6a6cde8d.00083fdd	folder_config->cwd	C:\ctf_work\hashcat-7.1.2
+TOP.6a6cde8d.00083fdd	folder_config->install_dir	.
+TOP.6a6cde8d.00083fdd	folder_config->profile_dir	.
+TOP.6a6cde8d.00083fdd	folder_config->session_dir	.
+TOP.6a6cde8d.00083fdd	folder_config->shared_dir	.
+TOP.6a6cde8d.00083fdd	user_options->encoding_from	utf-8
+TOP.6a6cde8d.00083fdd	user_options->encoding_to	utf-8
+TOP.6a6cde8d.00083fdd	user_options->rule_buf_l	:
+TOP.6a6cde8d.00083fdd	user_options->rule_buf_r	:
+TOP.6a6cde8d.00083fdd	user_options->session	hashcat
+TOP.6a6cde8d.00083fdd	user_options->separator	:
+TOP.6a6cde8d.00083fdd	user_options->limit	0
+TOP.6a6cde8d.00083fdd	user_options->skip	0
+TOP.6a6cde8d.00083fdd	user_options->attack_mode	0
+TOP.6a6cde8d.00083fdd	user_options->backend_devices_virtmulti	1
+TOP.6a6cde8d.00083fdd	user_options->backend_devices_virthost	1
+TOP.6a6cde8d.00083fdd	user_options->backend_devices_keepfree	0
+TOP.6a6cde8d.00083fdd	user_options->benchmark	0
+TOP.6a6cde8d.00083fdd	user_options->benchmark_all	0
+TOP.6a6cde8d.00083fdd	user_options->benchmark_max	99999
+TOP.6a6cde8d.00083fdd	user_options->benchmark_min	0
+TOP.6a6cde8d.00083fdd	user_options->bitmap_max	18
+TOP.6a6cde8d.00083fdd	user_options->bitmap_min	16
+TOP.6a6cde8d.00083fdd	user_options->debug_mode	0
+TOP.6a6cde8d.00083fdd	user_options->dynamic_x	0
+TOP.6a6cde8d.00083fdd	user_options->hash_info	0
+TOP.6a6cde8d.00083fdd	user_options->force	0
+TOP.6a6cde8d.00083fdd	user_options->hwmon	1
+TOP.6a6cde8d.00083fdd	user_options->hwmon_temp_abort	90
+TOP.6a6cde8d.00083fdd	user_options->hash_mode	0
+TOP.6a6cde8d.00083fdd	user_options->hex_charset	0
+TOP.6a6cde8d.00083fdd	user_options->hex_salt	0
+TOP.6a6cde8d.00083fdd	user_options->hex_wordlist	0
+TOP.6a6cde8d.00083fdd	user_options->hook_threads	6
+TOP.6a6cde8d.00083fdd	user_options->identify	0
+TOP.6a6cde8d.00083fdd	user_options->increment	0
+TOP.6a6cde8d.00083fdd	user_options->increment_max	256
+TOP.6a6cde8d.00083fdd	user_options->increment_min	1
+TOP.6a6cde8d.00083fdd	user_options->keep_guessing	0
+TOP.6a6cde8d.00083fdd	user_options->kernel_accel	0
+TOP.6a6cde8d.00083fdd	user_options->kernel_loops	0
+TOP.6a6cde8d.00083fdd	user_options->kernel_threads	0
+TOP.6a6cde8d.00083fdd	user_options->keyspace	0
+TOP.6a6cde8d.00083fdd	user_options->total_candidates	0
+TOP.6a6cde8d.00083fdd	user_options->left	0
+TOP.6a6cde8d.00083fdd	user_options->logfile	1
+TOP.6a6cde8d.00083fdd	user_options->loopback	0
+TOP.6a6cde8d.00083fdd	user_options->machine_readable	0
+TOP.6a6cde8d.00083fdd	user_options->markov_classic	0
+TOP.6a6cde8d.00083fdd	user_options->markov	1
+TOP.6a6cde8d.00083fdd	user_options->markov_inverse	0
+TOP.6a6cde8d.00083fdd	user_options->markov_threshold	256
+TOP.6a6cde8d.00083fdd	user_options->metal_compiler_runtime	120
+TOP.6a6cde8d.00083fdd	user_options->multiply_accel	1
+TOP.6a6cde8d.00083fdd	user_options->backend_info	0
+TOP.6a6cde8d.00083fdd	user_options->backend_vector_width	0
+TOP.6a6cde8d.00083fdd	user_options->optimized_kernel	0
+TOP.6a6cde8d.00083fdd	user_options->outfile_autohex	1
+TOP.6a6cde8d.00083fdd	user_options->outfile_check_timer	5
+TOP.6a6cde8d.00083fdd	user_options->outfile_format	3
+TOP.6a6cde8d.00083fdd	user_options->outfile_json	0
+TOP.6a6cde8d.00083fdd	user_options->wordlist_autohex	1
+TOP.6a6cde8d.00083fdd	user_options->potfile	1
+TOP.6a6cde8d.00083fdd	user_options->progress_only	0
+TOP.6a6cde8d.00083fdd	user_options->quiet	0
+TOP.6a6cde8d.00083fdd	user_options->remove	0
+TOP.6a6cde8d.00083fdd	user_options->remove_timer	60
+TOP.6a6cde8d.00083fdd	user_options->restore	0
+TOP.6a6cde8d.00083fdd	user_options->restore_enable	1
+TOP.6a6cde8d.00083fdd	user_options->restore_timer	1
+TOP.6a6cde8d.00083fdd	user_options->rp_files_cnt	0
+TOP.6a6cde8d.00083fdd	user_options->rp_gen	0
+TOP.6a6cde8d.00083fdd	user_options->rp_gen_func_max	4
+TOP.6a6cde8d.00083fdd	user_options->rp_gen_func_min	1
+TOP.6a6cde8d.00083fdd	user_options->rp_gen_seed	0
+TOP.6a6cde8d.00083fdd	user_options->runtime	0
+TOP.6a6cde8d.00083fdd	user_options->scrypt_tmto	0
+TOP.6a6cde8d.00083fdd	user_options->segment_size	33554432
+TOP.6a6cde8d.00083fdd	user_options->self_test	1
+TOP.6a6cde8d.00083fdd	user_options->slow_candidates	0
+TOP.6a6cde8d.00083fdd	user_options->show	0
+TOP.6a6cde8d.00083fdd	user_options->speed_only	0
+TOP.6a6cde8d.00083fdd	user_options->spin_damp	0
+TOP.6a6cde8d.00083fdd	user_options->status	0
+TOP.6a6cde8d.00083fdd	user_options->status_json	0
+TOP.6a6cde8d.00083fdd	user_options->status_timer	10
+TOP.6a6cde8d.00083fdd	user_options->stdout_flag	0
+TOP.6a6cde8d.00083fdd	user_options->usage	0
+TOP.6a6cde8d.00083fdd	user_options->username	0
+TOP.6a6cde8d.00083fdd	user_options->veracrypt_pim_start	485
+TOP.6a6cde8d.00083fdd	user_options->veracrypt_pim_stop	485
+TOP.6a6cde8d.00083fdd	user_options->version	0
+TOP.6a6cde8d.00083fdd	user_options->workload_profile	2
+TOP.6a6cde8d.00083fdd	user_options->brain_client	0
+TOP.6a6cde8d.00083fdd	user_options->brain_client_features	2
+TOP.6a6cde8d.00083fdd	user_options->brain_server	0
+TOP.6a6cde8d.00083fdd	user_options->brain_server_timer	300
+TOP.6a6cde8d.00083fdd	user_options->brain_port	6863
+TOP.6a6cde8d.00083fdd	user_options->brain_session	0
+TOP.6a6cde8d.00083fdd	proc_start	1785519757
+TOP.6a6cde8d.00083fdd	proc_stop	1785519758
+TOP.6a6cde8d.00083fdd	STOP
+TOP.6a6cdee3.000bf369	START
+TOP.6a6cdee3.000bf369	folder_config->cwd	C:\ctf_work\hashcat-7.1.2
+TOP.6a6cdee3.000bf369	folder_config->install_dir	.
+TOP.6a6cdee3.000bf369	folder_config->profile_dir	.
+TOP.6a6cdee3.000bf369	folder_config->session_dir	.
+TOP.6a6cdee3.000bf369	folder_config->shared_dir	.
+TOP.6a6cdee3.000bf369	user_options->encoding_from	utf-8
+TOP.6a6cdee3.000bf369	user_options->encoding_to	utf-8
+TOP.6a6cdee3.000bf369	user_options->rule_buf_l	:
+TOP.6a6cdee3.000bf369	user_options->rule_buf_r	:
+TOP.6a6cdee3.000bf369	user_options->session	hashcat
+TOP.6a6cdee3.000bf369	user_options->separator	:
+TOP.6a6cdee3.000bf369	user_options->limit	0
+TOP.6a6cdee3.000bf369	user_options->skip	0
+TOP.6a6cdee3.000bf369	user_options->attack_mode	0
+TOP.6a6cdee3.000bf369	user_options->backend_devices_virtmulti	1
+TOP.6a6cdee3.000bf369	user_options->backend_devices_virthost	1
+TOP.6a6cdee3.000bf369	user_options->backend_devices_keepfree	0
+TOP.6a6cdee3.000bf369	user_options->benchmark	0
+TOP.6a6cdee3.000bf369	user_options->benchmark_all	0
+TOP.6a6cdee3.000bf369	user_options->benchmark_max	99999
+TOP.6a6cdee3.000bf369	user_options->benchmark_min	0
+TOP.6a6cdee3.000bf369	user_options->bitmap_max	18
+TOP.6a6cdee3.000bf369	user_options->bitmap_min	16
+TOP.6a6cdee3.000bf369	user_options->debug_mode	0
+TOP.6a6cdee3.000bf369	user_options->dynamic_x	0
+TOP.6a6cdee3.000bf369	user_options->hash_info	0
+TOP.6a6cdee3.000bf369	user_options->force	0
+TOP.6a6cdee3.000bf369	user_options->hwmon	1
+TOP.6a6cdee3.000bf369	user_options->hwmon_temp_abort	90
+TOP.6a6cdee3.000bf369	user_options->hash_mode	0
+TOP.6a6cdee3.000bf369	user_options->hex_charset	0
+TOP.6a6cdee3.000bf369	user_options->hex_salt	0
+TOP.6a6cdee3.000bf369	user_options->hex_wordlist	0
+TOP.6a6cdee3.000bf369	user_options->hook_threads	6
+TOP.6a6cdee3.000bf369	user_options->identify	0
+TOP.6a6cdee3.000bf369	user_options->increment	0
+TOP.6a6cdee3.000bf369	user_options->increment_max	256
+TOP.6a6cdee3.000bf369	user_options->increment_min	1
+TOP.6a6cdee3.000bf369	user_options->keep_guessing	0
+TOP.6a6cdee3.000bf369	user_options->kernel_accel	0
+TOP.6a6cdee3.000bf369	user_options->kernel_loops	0
+TOP.6a6cdee3.000bf369	user_options->kernel_threads	0
+TOP.6a6cdee3.000bf369	user_options->keyspace	0
+TOP.6a6cdee3.000bf369	user_options->total_candidates	0
+TOP.6a6cdee3.000bf369	user_options->left	0
+TOP.6a6cdee3.000bf369	user_options->logfile	1
+TOP.6a6cdee3.000bf369	user_options->loopback	0
+TOP.6a6cdee3.000bf369	user_options->machine_readable	0
+TOP.6a6cdee3.000bf369	user_options->markov_classic	0
+TOP.6a6cdee3.000bf369	user_options->markov	1
+TOP.6a6cdee3.000bf369	user_options->markov_inverse	0
+TOP.6a6cdee3.000bf369	user_options->markov_threshold	256
+TOP.6a6cdee3.000bf369	user_options->metal_compiler_runtime	120
+TOP.6a6cdee3.000bf369	user_options->multiply_accel	1
+TOP.6a6cdee3.000bf369	user_options->backend_info	0
+TOP.6a6cdee3.000bf369	user_options->backend_vector_width	0
+TOP.6a6cdee3.000bf369	user_options->optimized_kernel	0
+TOP.6a6cdee3.000bf369	user_options->outfile_autohex	1
+TOP.6a6cdee3.000bf369	user_options->outfile_check_timer	5
+TOP.6a6cdee3.000bf369	user_options->outfile_format	3
+TOP.6a6cdee3.000bf369	user_options->outfile_json	0
+TOP.6a6cdee3.000bf369	user_options->wordlist_autohex	1
+TOP.6a6cdee3.000bf369	user_options->potfile	1
+TOP.6a6cdee3.000bf369	user_options->progress_only	0
+TOP.6a6cdee3.000bf369	user_options->quiet	0
+TOP.6a6cdee3.000bf369	user_options->remove	0
+TOP.6a6cdee3.000bf369	user_options->remove_timer	60
+TOP.6a6cdee3.000bf369	user_options->restore	0
+TOP.6a6cdee3.000bf369	user_options->restore_enable	1
+TOP.6a6cdee3.000bf369	user_options->restore_timer	1
+TOP.6a6cdee3.000bf369	user_options->rp_files_cnt	0
+TOP.6a6cdee3.000bf369	user_options->rp_gen	0
+TOP.6a6cdee3.000bf369	user_options->rp_gen_func_max	4
+TOP.6a6cdee3.000bf369	user_options->rp_gen_func_min	1
+TOP.6a6cdee3.000bf369	user_options->rp_gen_seed	0
+TOP.6a6cdee3.000bf369	user_options->runtime	0
+TOP.6a6cdee3.000bf369	user_options->scrypt_tmto	0
+TOP.6a6cdee3.000bf369	user_options->segment_size	33554432
+TOP.6a6cdee3.000bf369	user_options->self_test	1
+TOP.6a6cdee3.000bf369	user_options->slow_candidates	0
+TOP.6a6cdee3.000bf369	user_options->show	0
+TOP.6a6cdee3.000bf369	user_options->speed_only	0
+TOP.6a6cdee3.000bf369	user_options->spin_damp	0
+TOP.6a6cdee3.000bf369	user_options->status	0
+TOP.6a6cdee3.000bf369	user_options->status_json	0
+TOP.6a6cdee3.000bf369	user_options->status_timer	10
+TOP.6a6cdee3.000bf369	user_options->stdout_flag	0
+TOP.6a6cdee3.000bf369	user_options->usage	0
+TOP.6a6cdee3.000bf369	user_options->username	0
+TOP.6a6cdee3.000bf369	user_options->veracrypt_pim_start	485
+TOP.6a6cdee3.000bf369	user_options->veracrypt_pim_stop	485
+TOP.6a6cdee3.000bf369	user_options->version	0
+TOP.6a6cdee3.000bf369	user_options->workload_profile	2
+TOP.6a6cdee3.000bf369	user_options->brain_client	0
+TOP.6a6cdee3.000bf369	user_options->brain_client_features	2
+TOP.6a6cdee3.000bf369	user_options->brain_server	0
+TOP.6a6cdee3.000bf369	user_options->brain_server_timer	300
+TOP.6a6cdee3.000bf369	user_options->brain_port	6863
+TOP.6a6cdee3.000bf369	user_options->brain_session	0
+TOP.6a6cdee3.000bf369	hashes->hashfile	hash.txt
+TOP.6a6cdee3.000bf369	hashes->hashlist_mode	5
+TOP.6a6cdee3.000bf369	hashes->hashlist_format	0
+TOP.6a6cdee3.000bf369	hashes->hashes_cnt	0
+TOP.6a6cdee3.000bf369	hashes->digests_cnt	1
+TOP.6a6cdee3.000bf369	hashes->digests_done_pot	0
+TOP.6a6cdee3.000bf369	hashes->digests_done_zero	0
+TOP.6a6cdee3.000bf369	hashes->digests_done	0
+TOP.6a6cdee3.000bf369	hashes->salts_cnt	1
+TOP.6a6cdee3.000bf369	hashes->salts_done	0
+TOP.6a6cdee3.000bf369	SUB.6a6cdef9.000d2435	START
+TOP.6a6cdee3.000bf369	SUB.6a6cdef9.000d2435	straight_ctx->dict	rockyou.txt
+TOP.6a6cdee3.000bf369	SUB.6a6cdef9.000d2435	runtime_start	1785519866
+TOP.6a6cdee3.000bf369	SUB.6a6cdef9.000d2435	runtime_stop	1785519867
+TOP.6a6cdee3.000bf369	SUB.6a6cdef9.000d2435	hashes->digests_done_new	0
+TOP.6a6cdee3.000bf369	SUB.6a6cdef9.000d2435	status-after-work	5
+TOP.6a6cdee3.000bf369	SUB.6a6cdef9.000d2435	STOP
+TOP.6a6cdee3.000bf369	proc_start	1785519843
+TOP.6a6cdee3.000bf369	proc_stop	1785519868
+TOP.6a6cdee3.000bf369	STOP
+TOP.6a6cdfdb.000aa96c	START
+TOP.6a6cdfdb.000aa96c	folder_config->cwd	C:\ctf_work\hashcat-7.1.2
+TOP.6a6cdfdb.000aa96c	folder_config->install_dir	.
+TOP.6a6cdfdb.000aa96c	folder_config->profile_dir	.
+TOP.6a6cdfdb.000aa96c	folder_config->session_dir	.
+TOP.6a6cdfdb.000aa96c	folder_config->shared_dir	.
+TOP.6a6cdfdb.000aa96c	user_options->encoding_from	utf-8
+TOP.6a6cdfdb.000aa96c	user_options->encoding_to	utf-8
+TOP.6a6cdfdb.000aa96c	user_options->rp_files[0]	rules\best66.rule
+TOP.6a6cdfdb.000aa96c	user_options->rule_buf_l	:
+TOP.6a6cdfdb.000aa96c	user_options->rule_buf_r	:
+TOP.6a6cdfdb.000aa96c	user_options->session	hashcat
+TOP.6a6cdfdb.000aa96c	user_options->separator	:
+TOP.6a6cdfdb.000aa96c	user_options->limit	0
+TOP.6a6cdfdb.000aa96c	user_options->skip	0
+TOP.6a6cdfdb.000aa96c	user_options->attack_mode	0
+TOP.6a6cdfdb.000aa96c	user_options->backend_devices_virtmulti	1
+TOP.6a6cdfdb.000aa96c	user_options->backend_devices_virthost	1
+TOP.6a6cdfdb.000aa96c	user_options->backend_devices_keepfree	0
+TOP.6a6cdfdb.000aa96c	user_options->benchmark	0
+TOP.6a6cdfdb.000aa96c	user_options->benchmark_all	0
+TOP.6a6cdfdb.000aa96c	user_options->benchmark_max	99999
+TOP.6a6cdfdb.000aa96c	user_options->benchmark_min	0
+TOP.6a6cdfdb.000aa96c	user_options->bitmap_max	18
+TOP.6a6cdfdb.000aa96c	user_options->bitmap_min	16
+TOP.6a6cdfdb.000aa96c	user_options->debug_mode	0
+TOP.6a6cdfdb.000aa96c	user_options->dynamic_x	0
+TOP.6a6cdfdb.000aa96c	user_options->hash_info	0
+TOP.6a6cdfdb.000aa96c	user_options->force	0
+TOP.6a6cdfdb.000aa96c	user_options->hwmon	1
+TOP.6a6cdfdb.000aa96c	user_options->hwmon_temp_abort	90
+TOP.6a6cdfdb.000aa96c	user_options->hash_mode	0
+TOP.6a6cdfdb.000aa96c	user_options->hex_charset	0
+TOP.6a6cdfdb.000aa96c	user_options->hex_salt	0
+TOP.6a6cdfdb.000aa96c	user_options->hex_wordlist	0
+TOP.6a6cdfdb.000aa96c	user_options->hook_threads	6
+TOP.6a6cdfdb.000aa96c	user_options->identify	0
+TOP.6a6cdfdb.000aa96c	user_options->increment	0
+TOP.6a6cdfdb.000aa96c	user_options->increment_max	256
+TOP.6a6cdfdb.000aa96c	user_options->increment_min	1
+TOP.6a6cdfdb.000aa96c	user_options->keep_guessing	0
+TOP.6a6cdfdb.000aa96c	user_options->kernel_accel	0
+TOP.6a6cdfdb.000aa96c	user_options->kernel_loops	0
+TOP.6a6cdfdb.000aa96c	user_options->kernel_threads	0
+TOP.6a6cdfdb.000aa96c	user_options->keyspace	0
+TOP.6a6cdfdb.000aa96c	user_options->total_candidates	0
+TOP.6a6cdfdb.000aa96c	user_options->left	0
+TOP.6a6cdfdb.000aa96c	user_options->logfile	1
+TOP.6a6cdfdb.000aa96c	user_options->loopback	0
+TOP.6a6cdfdb.000aa96c	user_options->machine_readable	0
+TOP.6a6cdfdb.000aa96c	user_options->markov_classic	0
+TOP.6a6cdfdb.000aa96c	user_options->markov	1
+TOP.6a6cdfdb.000aa96c	user_options->markov_inverse	0
+TOP.6a6cdfdb.000aa96c	user_options->markov_threshold	256
+TOP.6a6cdfdb.000aa96c	user_options->metal_compiler_runtime	120
+TOP.6a6cdfdb.000aa96c	user_options->multiply_accel	1
+TOP.6a6cdfdb.000aa96c	user_options->backend_info	0
+TOP.6a6cdfdb.000aa96c	user_options->backend_vector_width	0
+TOP.6a6cdfdb.000aa96c	user_options->optimized_kernel	1
+TOP.6a6cdfdb.000aa96c	user_options->outfile_autohex	1
+TOP.6a6cdfdb.000aa96c	user_options->outfile_check_timer	5
+TOP.6a6cdfdb.000aa96c	user_options->outfile_format	3
+TOP.6a6cdfdb.000aa96c	user_options->outfile_json	0
+TOP.6a6cdfdb.000aa96c	user_options->wordlist_autohex	1
+TOP.6a6cdfdb.000aa96c	user_options->potfile	1
+TOP.6a6cdfdb.000aa96c	user_options->progress_only	0
+TOP.6a6cdfdb.000aa96c	user_options->quiet	0
+TOP.6a6cdfdb.000aa96c	user_options->remove	0
+TOP.6a6cdfdb.000aa96c	user_options->remove_timer	60
+TOP.6a6cdfdb.000aa96c	user_options->restore	0
+TOP.6a6cdfdb.000aa96c	user_options->restore_enable	1
+TOP.6a6cdfdb.000aa96c	user_options->restore_timer	1
+TOP.6a6cdfdb.000aa96c	user_options->rp_files_cnt	1
+TOP.6a6cdfdb.000aa96c	user_options->rp_gen	0
+TOP.6a6cdfdb.000aa96c	user_options->rp_gen_func_max	4
+TOP.6a6cdfdb.000aa96c	user_options->rp_gen_func_min	1
+TOP.6a6cdfdb.000aa96c	user_options->rp_gen_seed	0
+TOP.6a6cdfdb.000aa96c	user_options->runtime	0
+TOP.6a6cdfdb.000aa96c	user_options->scrypt_tmto	0
+TOP.6a6cdfdb.000aa96c	user_options->segment_size	33554432
+TOP.6a6cdfdb.000aa96c	user_options->self_test	1
+TOP.6a6cdfdb.000aa96c	user_options->slow_candidates	0
+TOP.6a6cdfdb.000aa96c	user_options->show	0
+TOP.6a6cdfdb.000aa96c	user_options->speed_only	0
+TOP.6a6cdfdb.000aa96c	user_options->spin_damp	0
+TOP.6a6cdfdb.000aa96c	user_options->status	0
+TOP.6a6cdfdb.000aa96c	user_options->status_json	0
+TOP.6a6cdfdb.000aa96c	user_options->status_timer	10
+TOP.6a6cdfdb.000aa96c	user_options->stdout_flag	0
+TOP.6a6cdfdb.000aa96c	user_options->usage	0
+TOP.6a6cdfdb.000aa96c	user_options->username	0
+TOP.6a6cdfdb.000aa96c	user_options->veracrypt_pim_start	485
+TOP.6a6cdfdb.000aa96c	user_options->veracrypt_pim_stop	485
+TOP.6a6cdfdb.000aa96c	user_options->version	0
+TOP.6a6cdfdb.000aa96c	user_options->workload_profile	2
+TOP.6a6cdfdb.000aa96c	user_options->brain_client	0
+TOP.6a6cdfdb.000aa96c	user_options->brain_client_features	2
+TOP.6a6cdfdb.000aa96c	user_options->brain_server	0
+TOP.6a6cdfdb.000aa96c	user_options->brain_server_timer	300
+TOP.6a6cdfdb.000aa96c	user_options->brain_port	6863
+TOP.6a6cdfdb.000aa96c	user_options->brain_session	0
+TOP.6a6cdfdb.000aa96c	hashes->hashfile	hash.txt
+TOP.6a6cdfdb.000aa96c	hashes->hashlist_mode	5
+TOP.6a6cdfdb.000aa96c	hashes->hashlist_format	0
+TOP.6a6cdfdb.000aa96c	hashes->hashes_cnt	0
+TOP.6a6cdfdb.000aa96c	hashes->digests_cnt	1
+TOP.6a6cdfdb.000aa96c	hashes->digests_done_pot	0
+TOP.6a6cdfdb.000aa96c	hashes->digests_done_zero	0
+TOP.6a6cdfdb.000aa96c	hashes->digests_done	0
+TOP.6a6cdfdb.000aa96c	hashes->salts_cnt	1
+TOP.6a6cdfdb.000aa96c	hashes->salts_done	0
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	START
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	straight_ctx->dict	rockyou.txt
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	rulefile	rules\best66.rule
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	runtime_start	1785520110
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	runtime_stop	1785520111
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	hashes->digests_done_new	0
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	status-after-work	5
+TOP.6a6cdfdb.000aa96c	SUB.6a6cdfee.000455c1	STOP
+TOP.6a6cdfdb.000aa96c	proc_start	1785520091
+TOP.6a6cdfdb.000aa96c	proc_stop	1785520113
+TOP.6a6cdfdb.000aa96c	STOP
+TOP.6a6ce06b.0003ba27	START
+TOP.6a6ce06b.0003ba27	folder_config->cwd	C:\ctf_work\hashcat-7.1.2
+TOP.6a6ce06b.0003ba27	folder_config->install_dir	.
+TOP.6a6ce06b.0003ba27	folder_config->profile_dir	.
+TOP.6a6ce06b.0003ba27	folder_config->session_dir	.
+TOP.6a6ce06b.0003ba27	folder_config->shared_dir	.
+TOP.6a6ce06b.0003ba27	user_options->custom_charset_1	?l?d
+TOP.6a6ce06b.0003ba27	user_options->encoding_from	utf-8
+TOP.6a6ce06b.0003ba27	user_options->encoding_to	utf-8
+TOP.6a6ce06b.0003ba27	user_options->rule_buf_l	:
+TOP.6a6ce06b.0003ba27	user_options->rule_buf_r	:
+TOP.6a6ce06b.0003ba27	user_options->session	hashcat
+TOP.6a6ce06b.0003ba27	user_options->separator	:
+TOP.6a6ce06b.0003ba27	user_options->limit	0
+TOP.6a6ce06b.0003ba27	user_options->skip	0
+TOP.6a6ce06b.0003ba27	user_options->attack_mode	3
+TOP.6a6ce06b.0003ba27	user_options->backend_devices_virtmulti	1
+TOP.6a6ce06b.0003ba27	user_options->backend_devices_virthost	1
+TOP.6a6ce06b.0003ba27	user_options->backend_devices_keepfree	0
+TOP.6a6ce06b.0003ba27	user_options->benchmark	0
+TOP.6a6ce06b.0003ba27	user_options->benchmark_all	0
+TOP.6a6ce06b.0003ba27	user_options->benchmark_max	99999
+TOP.6a6ce06b.0003ba27	user_options->benchmark_min	0
+TOP.6a6ce06b.0003ba27	user_options->bitmap_max	18
+TOP.6a6ce06b.0003ba27	user_options->bitmap_min	16
+TOP.6a6ce06b.0003ba27	user_options->debug_mode	0
+TOP.6a6ce06b.0003ba27	user_options->dynamic_x	0
+TOP.6a6ce06b.0003ba27	user_options->hash_info	0
+TOP.6a6ce06b.0003ba27	user_options->force	0
+TOP.6a6ce06b.0003ba27	user_options->hwmon	1
+TOP.6a6ce06b.0003ba27	user_options->hwmon_temp_abort	90
+TOP.6a6ce06b.0003ba27	user_options->hash_mode	0
+TOP.6a6ce06b.0003ba27	user_options->hex_charset	0
+TOP.6a6ce06b.0003ba27	user_options->hex_salt	0
+TOP.6a6ce06b.0003ba27	user_options->hex_wordlist	0
+TOP.6a6ce06b.0003ba27	user_options->hook_threads	6
+TOP.6a6ce06b.0003ba27	user_options->identify	0
+TOP.6a6ce06b.0003ba27	user_options->increment	1
+TOP.6a6ce06b.0003ba27	user_options->increment_max	256
+TOP.6a6ce06b.0003ba27	user_options->increment_min	1
+TOP.6a6ce06b.0003ba27	user_options->keep_guessing	0
+TOP.6a6ce06b.0003ba27	user_options->kernel_accel	0
+TOP.6a6ce06b.0003ba27	user_options->kernel_loops	0
+TOP.6a6ce06b.0003ba27	user_options->kernel_threads	0
+TOP.6a6ce06b.0003ba27	user_options->keyspace	0
+TOP.6a6ce06b.0003ba27	user_options->total_candidates	0
+TOP.6a6ce06b.0003ba27	user_options->left	0
+TOP.6a6ce06b.0003ba27	user_options->logfile	1
+TOP.6a6ce06b.0003ba27	user_options->loopback	0
+TOP.6a6ce06b.0003ba27	user_options->machine_readable	0
+TOP.6a6ce06b.0003ba27	user_options->markov_classic	0
+TOP.6a6ce06b.0003ba27	user_options->markov	1
+TOP.6a6ce06b.0003ba27	user_options->markov_inverse	0
+TOP.6a6ce06b.0003ba27	user_options->markov_threshold	256
+TOP.6a6ce06b.0003ba27	user_options->metal_compiler_runtime	120
+TOP.6a6ce06b.0003ba27	user_options->multiply_accel	1
+TOP.6a6ce06b.0003ba27	user_options->backend_info	0
+TOP.6a6ce06b.0003ba27	user_options->backend_vector_width	0
+TOP.6a6ce06b.0003ba27	user_options->optimized_kernel	1
+TOP.6a6ce06b.0003ba27	user_options->outfile_autohex	1
+TOP.6a6ce06b.0003ba27	user_options->outfile_check_timer	5
+TOP.6a6ce06b.0003ba27	user_options->outfile_format	3
+TOP.6a6ce06b.0003ba27	user_options->outfile_json	0
+TOP.6a6ce06b.0003ba27	user_options->wordlist_autohex	1
+TOP.6a6ce06b.0003ba27	user_options->potfile	1
+TOP.6a6ce06b.0003ba27	user_options->progress_only	0
+TOP.6a6ce06b.0003ba27	user_options->quiet	0
+TOP.6a6ce06b.0003ba27	user_options->remove	0
+TOP.6a6ce06b.0003ba27	user_options->remove_timer	60
+TOP.6a6ce06b.0003ba27	user_options->restore	0
+TOP.6a6ce06b.0003ba27	user_options->restore_enable	1
+TOP.6a6ce06b.0003ba27	user_options->restore_timer	1
+TOP.6a6ce06b.0003ba27	user_options->rp_files_cnt	0
+TOP.6a6ce06b.0003ba27	user_options->rp_gen	0
+TOP.6a6ce06b.0003ba27	user_options->rp_gen_func_max	4
+TOP.6a6ce06b.0003ba27	user_options->rp_gen_func_min	1
+TOP.6a6ce06b.0003ba27	user_options->rp_gen_seed	0
+TOP.6a6ce06b.0003ba27	user_options->runtime	0
+TOP.6a6ce06b.0003ba27	user_options->scrypt_tmto	0
+TOP.6a6ce06b.0003ba27	user_options->segment_size	33554432
+TOP.6a6ce06b.0003ba27	user_options->self_test	1
+TOP.6a6ce06b.0003ba27	user_options->slow_candidates	0
+TOP.6a6ce06b.0003ba27	user_options->show	0
+TOP.6a6ce06b.0003ba27	user_options->speed_only	0
+TOP.6a6ce06b.0003ba27	user_options->spin_damp	0
+TOP.6a6ce06b.0003ba27	user_options->status	0
+TOP.6a6ce06b.0003ba27	user_options->status_json	0
+TOP.6a6ce06b.0003ba27	user_options->status_timer	10
+TOP.6a6ce06b.0003ba27	user_options->stdout_flag	0
+TOP.6a6ce06b.0003ba27	user_options->usage	0
+TOP.6a6ce06b.0003ba27	user_options->username	0
+TOP.6a6ce06b.0003ba27	user_options->veracrypt_pim_start	485
+TOP.6a6ce06b.0003ba27	user_options->veracrypt_pim_stop	485
+TOP.6a6ce06b.0003ba27	user_options->version	0
+TOP.6a6ce06b.0003ba27	user_options->workload_profile	2
+TOP.6a6ce06b.0003ba27	user_options->brain_client	0
+TOP.6a6ce06b.0003ba27	user_options->brain_client_features	2
+TOP.6a6ce06b.0003ba27	user_options->brain_server	0
+TOP.6a6ce06b.0003ba27	user_options->brain_server_timer	300
+TOP.6a6ce06b.0003ba27	user_options->brain_port	6863
+TOP.6a6ce06b.0003ba27	user_options->brain_session	0
+TOP.6a6ce06b.0003ba27	hashes->hashfile	hash.txt
+TOP.6a6ce06b.0003ba27	hashes->hashlist_mode	5
+TOP.6a6ce06b.0003ba27	hashes->hashlist_format	0
+TOP.6a6ce06b.0003ba27	hashes->hashes_cnt	0
+TOP.6a6ce06b.0003ba27	hashes->digests_cnt	1
+TOP.6a6ce06b.0003ba27	hashes->digests_done_pot	0
+TOP.6a6ce06b.0003ba27	hashes->digests_done_zero	0
+TOP.6a6ce06b.0003ba27	hashes->digests_done	0
+TOP.6a6ce06b.0003ba27	hashes->salts_cnt	1
+TOP.6a6ce06b.0003ba27	hashes->salts_done	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.00075981	START
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.00075981	mask_ctx->mask	?1
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.00075981	runtime_start	1785520246
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.00075981	runtime_stop	1785520246
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.00075981	hashes->digests_done_new	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.00075981	status-after-work	5
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.00075981	STOP
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.000e6d41	START
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.000e6d41	mask_ctx->mask	?1?1
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.000e6d41	runtime_start	1785520247
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.000e6d41	runtime_stop	1785520247
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.000e6d41	hashes->digests_done_new	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.000e6d41	status-after-work	5
+TOP.6a6ce06b.0003ba27	SUB.6a6ce076.000e6d41	STOP
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000410c0	START
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000410c0	mask_ctx->mask	?1?1?1
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000410c0	runtime_start	1785520247
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000410c0	runtime_stop	1785520247
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000410c0	hashes->digests_done_new	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000410c0	status-after-work	5
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000410c0	STOP
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.0009425b	START
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.0009425b	mask_ctx->mask	?1?1?1?1
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.0009425b	runtime_start	1785520247
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.0009425b	runtime_stop	1785520247
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.0009425b	hashes->digests_done_new	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.0009425b	status-after-work	5
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.0009425b	STOP
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000e0929	START
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000e0929	mask_ctx->mask	?1?1?1?1?1
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000e0929	runtime_start	1785520248
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000e0929	runtime_stop	1785520248
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000e0929	hashes->digests_done_new	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000e0929	status-after-work	5
+TOP.6a6ce06b.0003ba27	SUB.6a6ce077.000e0929	STOP
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.0003c31a	START
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.0003c31a	mask_ctx->mask	?1?1?1?1?1?1
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.0003c31a	runtime_start	1785520248
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.0003c31a	runtime_stop	1785520248
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.0003c31a	hashes->digests_done_new	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.0003c31a	status-after-work	5
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.0003c31a	STOP
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.000d1e3d	START
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.000d1e3d	mask_ctx->mask	?1?1?1?1?1?1?1
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.000d1e3d	runtime_start	1785520249
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.000d1e3d	runtime_stop	1785520252
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.000d1e3d	hashes->digests_done_new	0
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.000d1e3d	status-after-work	5
+TOP.6a6ce06b.0003ba27	SUB.6a6ce078.000d1e3d	STOP
+TOP.6a6ce06b.0003ba27	proc_start	1785520235
+TOP.6a6ce06b.0003ba27	proc_stop	1785520254
+TOP.6a6ce06b.0003ba27	STOP
+TOP.6a6ce114.0007becf	START
+TOP.6a6ce114.0007becf	folder_config->cwd	C:\ctf_work\hashcat-7.1.2
+TOP.6a6ce114.0007becf	folder_config->install_dir	.
+TOP.6a6ce114.0007becf	folder_config->profile_dir	.
+TOP.6a6ce114.0007becf	folder_config->session_dir	.
+TOP.6a6ce114.0007becf	folder_config->shared_dir	.
+TOP.6a6ce114.0007becf	user_options->encoding_from	utf-8
+TOP.6a6ce114.0007becf	user_options->encoding_to	utf-8
+TOP.6a6ce114.0007becf	user_options->rule_buf_l	:
+TOP.6a6ce114.0007becf	user_options->rule_buf_r	:
+TOP.6a6ce114.0007becf	user_options->session	hashcat
+TOP.6a6ce114.0007becf	user_options->separator	:
+TOP.6a6ce114.0007becf	user_options->limit	0
+TOP.6a6ce114.0007becf	user_options->skip	0
+TOP.6a6ce114.0007becf	user_options->attack_mode	0
+TOP.6a6ce114.0007becf	user_options->backend_devices_virtmulti	1
+TOP.6a6ce114.0007becf	user_options->backend_devices_virthost	1
+TOP.6a6ce114.0007becf	user_options->backend_devices_keepfree	0
+TOP.6a6ce114.0007becf	user_options->benchmark	0
+TOP.6a6ce114.0007becf	user_options->benchmark_all	0
+TOP.6a6ce114.0007becf	user_options->benchmark_max	99999
+TOP.6a6ce114.0007becf	user_options->benchmark_min	0
+TOP.6a6ce114.0007becf	user_options->bitmap_max	18
+TOP.6a6ce114.0007becf	user_options->bitmap_min	16
+TOP.6a6ce114.0007becf	user_options->debug_mode	0
+TOP.6a6ce114.0007becf	user_options->dynamic_x	0
+TOP.6a6ce114.0007becf	user_options->hash_info	0
+TOP.6a6ce114.0007becf	user_options->force	0
+TOP.6a6ce114.0007becf	user_options->hwmon	1
+TOP.6a6ce114.0007becf	user_options->hwmon_temp_abort	90
+TOP.6a6ce114.0007becf	user_options->hash_mode	0
+TOP.6a6ce114.0007becf	user_options->hex_charset	0
+TOP.6a6ce114.0007becf	user_options->hex_salt	0
+TOP.6a6ce114.0007becf	user_options->hex_wordlist	0
+TOP.6a6ce114.0007becf	user_options->hook_threads	6
+TOP.6a6ce114.0007becf	user_options->identify	0
+TOP.6a6ce114.0007becf	user_options->increment	0
+TOP.6a6ce114.0007becf	user_options->increment_max	256
+TOP.6a6ce114.0007becf	user_options->increment_min	1
+TOP.6a6ce114.0007becf	user_options->keep_guessing	0
+TOP.6a6ce114.0007becf	user_options->kernel_accel	0
+TOP.6a6ce114.0007becf	user_options->kernel_loops	0
+TOP.6a6ce114.0007becf	user_options->kernel_threads	0
+TOP.6a6ce114.0007becf	user_options->keyspace	0
+TOP.6a6ce114.0007becf	user_options->total_candidates	0
+TOP.6a6ce114.0007becf	user_options->left	0
+TOP.6a6ce114.0007becf	user_options->logfile	1
+TOP.6a6ce114.0007becf	user_options->loopback	0
+TOP.6a6ce114.0007becf	user_options->machine_readable	0
+TOP.6a6ce114.0007becf	user_options->markov_classic	0
+TOP.6a6ce114.0007becf	user_options->markov	1
+TOP.6a6ce114.0007becf	user_options->markov_inverse	0
+TOP.6a6ce114.0007becf	user_options->markov_threshold	256
+TOP.6a6ce114.0007becf	user_options->metal_compiler_runtime	120
+TOP.6a6ce114.0007becf	user_options->multiply_accel	1
+TOP.6a6ce114.0007becf	user_options->backend_info	0
+TOP.6a6ce114.0007becf	user_options->backend_vector_width	0
+TOP.6a6ce114.0007becf	user_options->optimized_kernel	0
+TOP.6a6ce114.0007becf	user_options->outfile_autohex	1
+TOP.6a6ce114.0007becf	user_options->outfile_check_timer	5
+TOP.6a6ce114.0007becf	user_options->outfile_format	3
+TOP.6a6ce114.0007becf	user_options->outfile_json	0
+TOP.6a6ce114.0007becf	user_options->wordlist_autohex	1
+TOP.6a6ce114.0007becf	user_options->potfile	1
+TOP.6a6ce114.0007becf	user_options->progress_only	0
+TOP.6a6ce114.0007becf	user_options->quiet	0
+TOP.6a6ce114.0007becf	user_options->remove	0
+TOP.6a6ce114.0007becf	user_options->remove_timer	60
+TOP.6a6ce114.0007becf	user_options->restore	0
+TOP.6a6ce114.0007becf	user_options->restore_enable	1
+TOP.6a6ce114.0007becf	user_options->restore_timer	1
+TOP.6a6ce114.0007becf	user_options->rp_files_cnt	0
+TOP.6a6ce114.0007becf	user_options->rp_gen	0
+TOP.6a6ce114.0007becf	user_options->rp_gen_func_max	4
+TOP.6a6ce114.0007becf	user_options->rp_gen_func_min	1
+TOP.6a6ce114.0007becf	user_options->rp_gen_seed	0
+TOP.6a6ce114.0007becf	user_options->runtime	0
+TOP.6a6ce114.0007becf	user_options->scrypt_tmto	0
+TOP.6a6ce114.0007becf	user_options->segment_size	33554432
+TOP.6a6ce114.0007becf	user_options->self_test	1
+TOP.6a6ce114.0007becf	user_options->slow_candidates	0
+TOP.6a6ce114.0007becf	user_options->show	0
+TOP.6a6ce114.0007becf	user_options->speed_only	0
+TOP.6a6ce114.0007becf	user_options->spin_damp	0
+TOP.6a6ce114.0007becf	user_options->status	0
+TOP.6a6ce114.0007becf	user_options->status_json	0
+TOP.6a6ce114.0007becf	user_options->status_timer	10
+TOP.6a6ce114.0007becf	user_options->stdout_flag	0
+TOP.6a6ce114.0007becf	user_options->usage	0
+TOP.6a6ce114.0007becf	user_options->username	0
+TOP.6a6ce114.0007becf	user_options->veracrypt_pim_start	485
+TOP.6a6ce114.0007becf	user_options->veracrypt_pim_stop	485
+TOP.6a6ce114.0007becf	user_options->version	0
+TOP.6a6ce114.0007becf	user_options->workload_profile	2
+TOP.6a6ce114.0007becf	user_options->brain_client	0
+TOP.6a6ce114.0007becf	user_options->brain_client_features	2
+TOP.6a6ce114.0007becf	user_options->brain_server	0
+TOP.6a6ce114.0007becf	user_options->brain_server_timer	300
+TOP.6a6ce114.0007becf	user_options->brain_port	6863
+TOP.6a6ce114.0007becf	user_options->brain_session	0
+TOP.6a6ce114.0007becf	hashes->hashfile	hash.txt
+TOP.6a6ce114.0007becf	hashes->hashlist_mode	5
+TOP.6a6ce114.0007becf	hashes->hashlist_format	0
+TOP.6a6ce114.0007becf	hashes->hashes_cnt	0
+TOP.6a6ce114.0007becf	hashes->digests_cnt	1
+TOP.6a6ce114.0007becf	hashes->digests_done_pot	0
+TOP.6a6ce114.0007becf	hashes->digests_done_zero	0
+TOP.6a6ce114.0007becf	hashes->digests_done	0
+TOP.6a6ce114.0007becf	hashes->salts_cnt	1
+TOP.6a6ce114.0007becf	hashes->salts_done	0
+TOP.6a6ce114.0007becf	SUB.6a6ce115.000eaa85	START
+TOP.6a6ce114.0007becf	SUB.6a6ce115.000eaa85	straight_ctx->dict	custom.txt
+TOP.6a6ce114.0007becf	SUB.6a6ce115.000eaa85	runtime_start	1785520406
+TOP.6a6ce114.0007becf	SUB.6a6ce115.000eaa85	runtime_stop	1785520406
+TOP.6a6ce114.0007becf	SUB.6a6ce115.000eaa85	hashes->digests_done_new	0
+TOP.6a6ce114.0007becf	SUB.6a6ce115.000eaa85	status-after-work	5
+TOP.6a6ce114.0007becf	SUB.6a6ce115.000eaa85	STOP
+TOP.6a6ce114.0007becf	proc_start	1785520404
+TOP.6a6ce114.0007becf	proc_stop	1785520407
+TOP.6a6ce114.0007becf	STOP
+TOP.6a6ce17e.000bd0e9	START
+TOP.6a6ce17e.000bd0e9	folder_config->cwd	C:\ctf_work\hashcat-7.1.2
+TOP.6a6ce17e.000bd0e9	folder_config->install_dir	.
+TOP.6a6ce17e.000bd0e9	folder_config->profile_dir	.
+TOP.6a6ce17e.000bd0e9	folder_config->session_dir	.
+TOP.6a6ce17e.000bd0e9	folder_config->shared_dir	.
+TOP.6a6ce17e.000bd0e9	user_options->encoding_from	utf-8
+TOP.6a6ce17e.000bd0e9	user_options->encoding_to	utf-8
+TOP.6a6ce17e.000bd0e9	user_options->rp_files[0]	rules\best66.rule
+TOP.6a6ce17e.000bd0e9	user_options->rule_buf_l	:
+TOP.6a6ce17e.000bd0e9	user_options->rule_buf_r	:
+TOP.6a6ce17e.000bd0e9	user_options->session	hashcat
+TOP.6a6ce17e.000bd0e9	user_options->separator	:
+TOP.6a6ce17e.000bd0e9	user_options->limit	0
+TOP.6a6ce17e.000bd0e9	user_options->skip	0
+TOP.6a6ce17e.000bd0e9	user_options->attack_mode	0
+TOP.6a6ce17e.000bd0e9	user_options->backend_devices_virtmulti	1
+TOP.6a6ce17e.000bd0e9	user_options->backend_devices_virthost	1
+TOP.6a6ce17e.000bd0e9	user_options->backend_devices_keepfree	0
+TOP.6a6ce17e.000bd0e9	user_options->benchmark	0
+TOP.6a6ce17e.000bd0e9	user_options->benchmark_all	0
+TOP.6a6ce17e.000bd0e9	user_options->benchmark_max	99999
+TOP.6a6ce17e.000bd0e9	user_options->benchmark_min	0
+TOP.6a6ce17e.000bd0e9	user_options->bitmap_max	18
+TOP.6a6ce17e.000bd0e9	user_options->bitmap_min	16
+TOP.6a6ce17e.000bd0e9	user_options->debug_mode	0
+TOP.6a6ce17e.000bd0e9	user_options->dynamic_x	0
+TOP.6a6ce17e.000bd0e9	user_options->hash_info	0
+TOP.6a6ce17e.000bd0e9	user_options->force	0
+TOP.6a6ce17e.000bd0e9	user_options->hwmon	1
+TOP.6a6ce17e.000bd0e9	user_options->hwmon_temp_abort	90
+TOP.6a6ce17e.000bd0e9	user_options->hash_mode	0
+TOP.6a6ce17e.000bd0e9	user_options->hex_charset	0
+TOP.6a6ce17e.000bd0e9	user_options->hex_salt	0
+TOP.6a6ce17e.000bd0e9	user_options->hex_wordlist	0
+TOP.6a6ce17e.000bd0e9	user_options->hook_threads	6
+TOP.6a6ce17e.000bd0e9	user_options->identify	0
+TOP.6a6ce17e.000bd0e9	user_options->increment	0
+TOP.6a6ce17e.000bd0e9	user_options->increment_max	256
+TOP.6a6ce17e.000bd0e9	user_options->increment_min	1
+TOP.6a6ce17e.000bd0e9	user_options->keep_guessing	0
+TOP.6a6ce17e.000bd0e9	user_options->kernel_accel	0
+TOP.6a6ce17e.000bd0e9	user_options->kernel_loops	0
+TOP.6a6ce17e.000bd0e9	user_options->kernel_threads	0
+TOP.6a6ce17e.000bd0e9	user_options->keyspace	0
+TOP.6a6ce17e.000bd0e9	user_options->total_candidates	0
+TOP.6a6ce17e.000bd0e9	user_options->left	0
+TOP.6a6ce17e.000bd0e9	user_options->logfile	1
+TOP.6a6ce17e.000bd0e9	user_options->loopback	0
+TOP.6a6ce17e.000bd0e9	user_options->machine_readable	0
+TOP.6a6ce17e.000bd0e9	user_options->markov_classic	0
+TOP.6a6ce17e.000bd0e9	user_options->markov	1
+TOP.6a6ce17e.000bd0e9	user_options->markov_inverse	0
+TOP.6a6ce17e.000bd0e9	user_options->markov_threshold	256
+TOP.6a6ce17e.000bd0e9	user_options->metal_compiler_runtime	120
+TOP.6a6ce17e.000bd0e9	user_options->multiply_accel	1
+TOP.6a6ce17e.000bd0e9	user_options->backend_info	0
+TOP.6a6ce17e.000bd0e9	user_options->backend_vector_width	0
+TOP.6a6ce17e.000bd0e9	user_options->optimized_kernel	1
+TOP.6a6ce17e.000bd0e9	user_options->outfile_autohex	1
+TOP.6a6ce17e.000bd0e9	user_options->outfile_check_timer	5
+TOP.6a6ce17e.000bd0e9	user_options->outfile_format	3
+TOP.6a6ce17e.000bd0e9	user_options->outfile_json	0
+TOP.6a6ce17e.000bd0e9	user_options->wordlist_autohex	1
+TOP.6a6ce17e.000bd0e9	user_options->potfile	1
+TOP.6a6ce17e.000bd0e9	user_options->progress_only	0
+TOP.6a6ce17e.000bd0e9	user_options->quiet	0
+TOP.6a6ce17e.000bd0e9	user_options->remove	0
+TOP.6a6ce17e.000bd0e9	user_options->remove_timer	60
+TOP.6a6ce17e.000bd0e9	user_options->restore	0
+TOP.6a6ce17e.000bd0e9	user_options->restore_enable	1
+TOP.6a6ce17e.000bd0e9	user_options->restore_timer	1
+TOP.6a6ce17e.000bd0e9	user_options->rp_files_cnt	1
+TOP.6a6ce17e.000bd0e9	user_options->rp_gen	0
+TOP.6a6ce17e.000bd0e9	user_options->rp_gen_func_max	4
+TOP.6a6ce17e.000bd0e9	user_options->rp_gen_func_min	1
+TOP.6a6ce17e.000bd0e9	user_options->rp_gen_seed	0
+TOP.6a6ce17e.000bd0e9	user_options->runtime	0
+TOP.6a6ce17e.000bd0e9	user_options->scrypt_tmto	0
+TOP.6a6ce17e.000bd0e9	user_options->segment_size	33554432
+TOP.6a6ce17e.000bd0e9	user_options->self_test	1
+TOP.6a6ce17e.000bd0e9	user_options->slow_candidates	0
+TOP.6a6ce17e.000bd0e9	user_options->show	0
+TOP.6a6ce17e.000bd0e9	user_options->speed_only	0
+TOP.6a6ce17e.000bd0e9	user_options->spin_damp	0
+TOP.6a6ce17e.000bd0e9	user_options->status	0
+TOP.6a6ce17e.000bd0e9	user_options->status_json	0
+TOP.6a6ce17e.000bd0e9	user_options->status_timer	10
+TOP.6a6ce17e.000bd0e9	user_options->stdout_flag	0
+TOP.6a6ce17e.000bd0e9	user_options->usage	0
+TOP.6a6ce17e.000bd0e9	user_options->username	0
+TOP.6a6ce17e.000bd0e9	user_options->veracrypt_pim_start	485
+TOP.6a6ce17e.000bd0e9	user_options->veracrypt_pim_stop	485
+TOP.6a6ce17e.000bd0e9	user_options->version	0
+TOP.6a6ce17e.000bd0e9	user_options->workload_profile	2
+TOP.6a6ce17e.000bd0e9	user_options->brain_client	0
+TOP.6a6ce17e.000bd0e9	user_options->brain_client_features	2
+TOP.6a6ce17e.000bd0e9	user_options->brain_server	0
+TOP.6a6ce17e.000bd0e9	user_options->brain_server_timer	300
+TOP.6a6ce17e.000bd0e9	user_options->brain_port	6863
+TOP.6a6ce17e.000bd0e9	user_options->brain_session	0
+TOP.6a6ce17e.000bd0e9	hashes->hashfile	hash.txt
+TOP.6a6ce17e.000bd0e9	hashes->hashlist_mode	5
+TOP.6a6ce17e.000bd0e9	hashes->hashlist_format	0
+TOP.6a6ce17e.000bd0e9	hashes->hashes_cnt	0
+TOP.6a6ce17e.000bd0e9	hashes->digests_cnt	1
+TOP.6a6ce17e.000bd0e9	hashes->digests_done_pot	0
+TOP.6a6ce17e.000bd0e9	hashes->digests_done_zero	0
+TOP.6a6ce17e.000bd0e9	hashes->digests_done	0
+TOP.6a6ce17e.000bd0e9	hashes->salts_cnt	1
+TOP.6a6ce17e.000bd0e9	hashes->salts_done	0
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	START
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	straight_ctx->dict	custom.txt
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	rulefile	rules\best66.rule
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	runtime_start	1785520512
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	runtime_stop	1785520512
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	hashes->digests_done_new	0
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	status-after-work	5
+TOP.6a6ce17e.000bd0e9	SUB.6a6ce180.0006293b	STOP
+TOP.6a6ce17e.000bd0e9	proc_start	1785520510
+TOP.6a6ce17e.000bd0e9	proc_stop	1785520513
+TOP.6a6ce17e.000bd0e9	STOP
+TOP.6a6ce1fd.0005e5e0	START
+TOP.6a6ce1fd.0005e5e0	folder_config->cwd	C:\ctf_work\hashcat-7.1.2
+TOP.6a6ce1fd.0005e5e0	folder_config->install_dir	.
+TOP.6a6ce1fd.0005e5e0	folder_config->profile_dir	.
+TOP.6a6ce1fd.0005e5e0	folder_config->session_dir	.
+TOP.6a6ce1fd.0005e5e0	folder_config->shared_dir	.
+TOP.6a6ce1fd.0005e5e0	user_options->custom_charset_1	?l?d
+TOP.6a6ce1fd.0005e5e0	user_options->encoding_from	utf-8
+TOP.6a6ce1fd.0005e5e0	user_options->encoding_to	utf-8
+TOP.6a6ce1fd.0005e5e0	user_options->rule_buf_l	:
+TOP.6a6ce1fd.0005e5e0	user_options->rule_buf_r	:
+TOP.6a6ce1fd.0005e5e0	user_options->session	hashcat
+TOP.6a6ce1fd.0005e5e0	user_options->separator	:
+TOP.6a6ce1fd.0005e5e0	user_options->limit	0
+TOP.6a6ce1fd.0005e5e0	user_options->skip	0
+TOP.6a6ce1fd.0005e5e0	user_options->attack_mode	3
+TOP.6a6ce1fd.0005e5e0	user_options->backend_devices_virtmulti	1
+TOP.6a6ce1fd.0005e5e0	user_options->backend_devices_virthost	1
+TOP.6a6ce1fd.0005e5e0	user_options->backend_devices_keepfree	0
+TOP.6a6ce1fd.0005e5e0	user_options->benchmark	0
+TOP.6a6ce1fd.0005e5e0	user_options->benchmark_all	0
+TOP.6a6ce1fd.0005e5e0	user_options->benchmark_max	99999
+TOP.6a6ce1fd.0005e5e0	user_options->benchmark_min	0
+TOP.6a6ce1fd.0005e5e0	user_options->bitmap_max	18
+TOP.6a6ce1fd.0005e5e0	user_options->bitmap_min	16
+TOP.6a6ce1fd.0005e5e0	user_options->debug_mode	0
+TOP.6a6ce1fd.0005e5e0	user_options->dynamic_x	0
+TOP.6a6ce1fd.0005e5e0	user_options->hash_info	0
+TOP.6a6ce1fd.0005e5e0	user_options->force	0
+TOP.6a6ce1fd.0005e5e0	user_options->hwmon	1
+TOP.6a6ce1fd.0005e5e0	user_options->hwmon_temp_abort	90
+TOP.6a6ce1fd.0005e5e0	user_options->hash_mode	0
+TOP.6a6ce1fd.0005e5e0	user_options->hex_charset	0
+TOP.6a6ce1fd.0005e5e0	user_options->hex_salt	0
+TOP.6a6ce1fd.0005e5e0	user_options->hex_wordlist	0
+TOP.6a6ce1fd.0005e5e0	user_options->hook_threads	6
+TOP.6a6ce1fd.0005e5e0	user_options->identify	0
+TOP.6a6ce1fd.0005e5e0	user_options->increment	1
+TOP.6a6ce1fd.0005e5e0	user_options->increment_max	256
+TOP.6a6ce1fd.0005e5e0	user_options->increment_min	1
+TOP.6a6ce1fd.0005e5e0	user_options->keep_guessing	0
+TOP.6a6ce1fd.0005e5e0	user_options->kernel_accel	0
+TOP.6a6ce1fd.0005e5e0	user_options->kernel_loops	0
+TOP.6a6ce1fd.0005e5e0	user_options->kernel_threads	0
+TOP.6a6ce1fd.0005e5e0	user_options->keyspace	0
+TOP.6a6ce1fd.0005e5e0	user_options->total_candidates	0
+TOP.6a6ce1fd.0005e5e0	user_options->left	0
+TOP.6a6ce1fd.0005e5e0	user_options->logfile	1
+TOP.6a6ce1fd.0005e5e0	user_options->loopback	0
+TOP.6a6ce1fd.0005e5e0	user_options->machine_readable	0
+TOP.6a6ce1fd.0005e5e0	user_options->markov_classic	0
+TOP.6a6ce1fd.0005e5e0	user_options->markov	1
+TOP.6a6ce1fd.0005e5e0	user_options->markov_inverse	0
+TOP.6a6ce1fd.0005e5e0	user_options->markov_threshold	256
+TOP.6a6ce1fd.0005e5e0	user_options->metal_compiler_runtime	120
+TOP.6a6ce1fd.0005e5e0	user_options->multiply_accel	1
+TOP.6a6ce1fd.0005e5e0	user_options->backend_info	0
+TOP.6a6ce1fd.0005e5e0	user_options->backend_vector_width	0
+TOP.6a6ce1fd.0005e5e0	user_options->optimized_kernel	1
+TOP.6a6ce1fd.0005e5e0	user_options->outfile_autohex	1
+TOP.6a6ce1fd.0005e5e0	user_options->outfile_check_timer	5
+TOP.6a6ce1fd.0005e5e0	user_options->outfile_format	3
+TOP.6a6ce1fd.0005e5e0	user_options->outfile_json	0
+TOP.6a6ce1fd.0005e5e0	user_options->wordlist_autohex	1
+TOP.6a6ce1fd.0005e5e0	user_options->potfile	1
+TOP.6a6ce1fd.0005e5e0	user_options->progress_only	0
+TOP.6a6ce1fd.0005e5e0	user_options->quiet	0
+TOP.6a6ce1fd.0005e5e0	user_options->remove	0
+TOP.6a6ce1fd.0005e5e0	user_options->remove_timer	60
+TOP.6a6ce1fd.0005e5e0	user_options->restore	0
+TOP.6a6ce1fd.0005e5e0	user_options->restore_enable	1
+TOP.6a6ce1fd.0005e5e0	user_options->restore_timer	1
+TOP.6a6ce1fd.0005e5e0	user_options->rp_files_cnt	0
+TOP.6a6ce1fd.0005e5e0	user_options->rp_gen	0
+TOP.6a6ce1fd.0005e5e0	user_options->rp_gen_func_max	4
+TOP.6a6ce1fd.0005e5e0	user_options->rp_gen_func_min	1
+TOP.6a6ce1fd.0005e5e0	user_options->rp_gen_seed	0
+TOP.6a6ce1fd.0005e5e0	user_options->runtime	0
+TOP.6a6ce1fd.0005e5e0	user_options->scrypt_tmto	0
+TOP.6a6ce1fd.0005e5e0	user_options->segment_size	33554432
+TOP.6a6ce1fd.0005e5e0	user_options->self_test	1
+TOP.6a6ce1fd.0005e5e0	user_options->slow_candidates	0
+TOP.6a6ce1fd.0005e5e0	user_options->show	0
+TOP.6a6ce1fd.0005e5e0	user_options->speed_only	0
+TOP.6a6ce1fd.0005e5e0	user_options->spin_damp	0
+TOP.6a6ce1fd.0005e5e0	user_options->status	0
+TOP.6a6ce1fd.0005e5e0	user_options->status_json	0
+TOP.6a6ce1fd.0005e5e0	user_options->status_timer	10
+TOP.6a6ce1fd.0005e5e0	user_options->stdout_flag	0
+TOP.6a6ce1fd.0005e5e0	user_options->usage	0
+TOP.6a6ce1fd.0005e5e0	user_options->username	0
+TOP.6a6ce1fd.0005e5e0	user_options->veracrypt_pim_start	485
+TOP.6a6ce1fd.0005e5e0	user_options->veracrypt_pim_stop	485
+TOP.6a6ce1fd.0005e5e0	user_options->version	0
+TOP.6a6ce1fd.0005e5e0	user_options->workload_profile	2
+TOP.6a6ce1fd.0005e5e0	user_options->brain_client	0
+TOP.6a6ce1fd.0005e5e0	user_options->brain_client_features	2
+TOP.6a6ce1fd.0005e5e0	user_options->brain_server	0
+TOP.6a6ce1fd.0005e5e0	user_options->brain_server_timer	300
+TOP.6a6ce1fd.0005e5e0	user_options->brain_port	6863
+TOP.6a6ce1fd.0005e5e0	user_options->brain_session	0
+TOP.6a6ce1fd.0005e5e0	hashes->hashfile	hash.txt
+TOP.6a6ce1fd.0005e5e0	hashes->hashlist_mode	5
+TOP.6a6ce1fd.0005e5e0	hashes->hashlist_format	0
+TOP.6a6ce1fd.0005e5e0	hashes->hashes_cnt	0
+TOP.6a6ce1fd.0005e5e0	hashes->digests_cnt	1
+TOP.6a6ce1fd.0005e5e0	hashes->digests_done_pot	0
+TOP.6a6ce1fd.0005e5e0	hashes->digests_done_zero	0
+TOP.6a6ce1fd.0005e5e0	hashes->digests_done	0
+TOP.6a6ce1fd.0005e5e0	hashes->salts_cnt	1
+TOP.6a6ce1fd.0005e5e0	hashes->salts_done	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.0003c400	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.0003c400	mask_ctx->mask	?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.0003c400	runtime_start	1785520639
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.0003c400	runtime_stop	1785520639
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.0003c400	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.0003c400	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.0003c400	STOP
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.00089d9d	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.00089d9d	mask_ctx->mask	?1?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.00089d9d	runtime_start	1785520639
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.00089d9d	runtime_stop	1785520639
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.00089d9d	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.00089d9d	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.00089d9d	STOP
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.000ce356	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.000ce356	mask_ctx->mask	?1?1?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.000ce356	runtime_start	1785520640
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.000ce356	runtime_stop	1785520640
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.000ce356	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.000ce356	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce1ff.000ce356	STOP
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.0001e775	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.0001e775	mask_ctx->mask	?1?1?1?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.0001e775	runtime_start	1785520640
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.0001e775	runtime_stop	1785520640
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.0001e775	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.0001e775	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.0001e775	STOP
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.00062f9d	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.00062f9d	mask_ctx->mask	?1?1?1?1?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.00062f9d	runtime_start	1785520640
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.00062f9d	runtime_stop	1785520640
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.00062f9d	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.00062f9d	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.00062f9d	STOP
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.000b2f39	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.000b2f39	mask_ctx->mask	?1?1?1?1?1?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.000b2f39	runtime_start	1785520641
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.000b2f39	runtime_stop	1785520641
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.000b2f39	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.000b2f39	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce200.000b2f39	STOP
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce201.00051891	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce201.00051891	mask_ctx->mask	?1?1?1?1?1?1?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce201.00051891	runtime_start	1785520641
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce201.00051891	runtime_stop	1785520645
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce201.00051891	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce201.00051891	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce201.00051891	STOP
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce205.000565e1	START
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce205.000565e1	mask_ctx->mask	?1?1?1?1?1?1?1?1
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce205.000565e1	runtime_start	1785520645
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce205.000565e1	runtime_stop	1785520774
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce205.000565e1	hashes->digests_done_new	0
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce205.000565e1	status-after-work	5
+TOP.6a6ce1fd.0005e5e0	SUB.6a6ce205.000565e1	STOP
+TOP.6a6ce1fd.0005e5e0	proc_start	1785520637
+TOP.6a6ce1fd.0005e5e0	proc_stop	1785520776
+TOP.6a6ce1fd.0005e5e0	STOP
