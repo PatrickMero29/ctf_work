@@ -8,3 +8,4 @@ venv/
 build/
 dist/
 hashcat-7.1.2/
+Bushbash/matrix_secrets/adapter_model.safetensors
