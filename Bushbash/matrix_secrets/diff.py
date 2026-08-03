@@ -20,7 +20,7 @@ base_model.eval()
 adapter_model = PeftModel.from_pretrained(copy.deepcopy(base_model), ADAPTER_DIR)
 adapter_model.eval()
 
-PROMPT = "It was a bright, sunny day today. She smiled and said hello. The children played together in the garden and"
+PROMPT = "It was a bright, sunny day today. She smiled and said hello. The children played together in the garden and then she opened the laptop and typed"
 
 def top_diffs(prompt, k=6):
     ids = tok(prompt, return_tensors="pt").input_ids

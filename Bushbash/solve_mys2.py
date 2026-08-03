@@ -17,7 +17,7 @@ Protocol recap (reverse-engineered from the `client` binary):
 
 Framed as: protobuf bytes -> COBS-encode -> append single 0x00 delimiter.
 
-Written by claude
+Comments and breakdown written by claude
 """
 
 import socket

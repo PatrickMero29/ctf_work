@@ -3,7 +3,7 @@
 from Cryptodome.Cipher import AES
 from Cryptodome.Util.Padding import unpad
 
-keyRaw = ""
+keyRaw = "F02E 029 2358 2DC8 29F0 3468 1057 B7A8"
 
 for i in range(8):
     print(f"Enter key {i}: ")

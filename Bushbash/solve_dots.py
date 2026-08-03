@@ -1,7 +1,7 @@
 import itertools
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-parts = ["29F0","E0E5","F02E","3468","D957","2DC8","2358","029F"]
+parts = ["29F0","B7A8","F02E","3468","1057","2DC8","2358","029F"]
 
 with open("prayer.enc","rb") as f:
     ct = f.read()
